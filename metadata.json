@@ -1,0 +1,6 @@
+{
+  "name": "Treino IA",
+  "description": "Aplicativo Fitness Inteligente que gera treinos com Inteligência Artificial, controla o descanso e acompanha sua evolução.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
